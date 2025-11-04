@@ -1,4 +1,4 @@
-# Materials for the participants of the course "Introduction to Git" (3-7 November 2025) 
+just test: # Materials for the participants of the course "Introduction to Git" (3-7 November 2025) 
 
 This repository contains the material for the exercises for the participants of the course "Introduction to Git" as well as copies of the lectures. 
 
